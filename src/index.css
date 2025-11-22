@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+:root{
+  --hero-from: #1F3A93;
+  --hero-via:  #2746B8;
+  --hero-to:   #0A1B4D;
+  --hero-radial: rgba(255,255,255,0.12);
+}
+
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  height: auto;          
+  overflow-x: hidden;    
+  overflow-y: auto;      
+}
+
+
+#root {
+  min-height: 100%;     
+  height: auto;
+}
+
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
